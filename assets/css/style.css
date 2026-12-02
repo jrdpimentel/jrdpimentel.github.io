@@ -1303,6 +1303,34 @@ textarea.form-input::-webkit-resizer { display: none; }
 
 .form-input:focus:invalid { border-color: var(--bittersweet-shimmer); }
 
+.resume-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: max-content;
+  margin-bottom: 30px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: var(--text-gradient-yellow);
+  color: var(--smoky-black);
+  font-size: var(--fs-6);
+  font-weight: var(--fw-500);
+  box-shadow: var(--shadow-2);
+  transition: var(--transition-1);
+}
+
+.resume-download ion-icon {
+  font-size: 18px;
+  --ionicon-stroke-width: 48px;
+}
+
+.resume-download:hover,
+.resume-download:focus {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
 .form-btn {
   position: relative;
   width: 100%;
